@@ -1,5 +1,5 @@
 {
-    "version": 44,
+    "version": 31,
     "profileName": "testFromAndroid",
     "deviceSnapshot": {},
     "managementRequests": [],
@@ -38,13 +38,21 @@
         "com.koshermobile.agent",
         "com.samsung.android.app.notes",
         "com.sec.android.app.popupcalculator",
+        "com.sec.android.app.voicenote",
         "com.tranzmate",
         "com.waze",
         "fm.jewishmusic.application",
-        "com.koshermobile.filteredstore"
+        "kcm.fm.volume",
+        "com.microsoft.appmanager",
+        "com.koshermobile.filteredstore",
+        "com.microsoft",
+        "com.egged.egg",
+        "com.google.android.apps.docs",
+        "com.chrome.beta",
+        "com.chrome.dev",
+        "com.google.android.webview.canary"
     ],
     "blockedApps": [
-        "com.sec.android.app.voicenote",
         "com.samsung.android.video"
     ],
     "restrictions": {
@@ -57,7 +65,6 @@
     },
     "active": true,
     "affectedPackages": [
-        "com.sec.android.app.voicenote",
         "com.samsung.android.video"
     ],
     "blockedSystemApps": [],
