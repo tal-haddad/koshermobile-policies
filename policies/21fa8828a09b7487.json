@@ -1,7 +1,1058 @@
 {
-    "version": 43,
-    "profileName": "default",
-    "deviceSnapshot": {},
+    "version": 30,
+    "profileName": "testFromAndroid",
+    "deviceSnapshot": {
+        "device": {
+            "deviceId": "21fa8828a09b7487",
+            "manufacturer": "samsung",
+            "model": "SM-G973F",
+            "device": "beyond1",
+            "androidVersion": "10",
+            "sdk": 29
+        },
+        "ownerName": "טל חדד",
+        "avatar": {
+            "type": "photo",
+            "color": -1734094,
+            "jpegBase64": "\/9j\/4AAQSkZJRgABAQAAAQABAAD\/2wBDAAsICAoIBwsKCQoNDAsNERwSEQ8PESIZGhQcKSQrKigkJyctMkA3LTA9MCcnOEw5PUNFSElIKzZPVU5GVEBHSEX\/2wBDAQwNDREPESESEiFFLicuRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUX\/wAARCABIAEgDASIAAhEBAxEB\/8QAGgAAAgMBAQAAAAAAAAAAAAAABAUAAwYCAf\/EADEQAAIBAwMDAgMHBQEAAAAAAAECAwAEEQUSITFBYRNRIjKBFEJScZGhsSMkksHR8f\/EABgBAAMBAQAAAAAAAAAAAAAAAAECAwAE\/8QAGxEBAQEBAAMBAAAAAAAAAAAAAQARAiExQRL\/2gAMAwEAAhEDEQA\/ADjJzXgbNc4qq7uPstrJLuXKjgN3NcV1VzyrGN0jhV92OKBl160icqCz47qOKRJYX+pSNKVOGOd7nA+nirJNBmjX+pLz46U+H1h5fRO49dspCFMhQn8QxTAHIBByD0IrFJYXHrBVUYHPNO4XutLTfLmS1yAT12eR4oIHqwv2fBjirUwwoaKRJo1eNgytyCO9ERkKRS7GsC4PIzUq4LxUo2kwIPeld3\/darDbsAY0+NvNMRt7ySH8yP8AlCtbJLqBIbO6Eqf1o5kB1yJfVLGBtklwgPsO1WxXVrdAmGRXx12nNJLqznHwRwRBc\/hJNH6NZyQs7SKBke1bAKpu3j6taxSbEjkkbP3ENNrHZfxPb3NvNEsy7VMkZAP1pLqWm3D3Rkjk2q3TAHFN9Kvr+ziWKOTKd1dQQaVDNh5lWlxy6fe3OnTjmPn9\/wDYxThTiiNWst12198jNAm5QvzEk\/6FARs2flb\/ABNb35k9Te1cOuO4qUFbXccUwDMPIqUSGyNmNe20oF1GWx3Gfz\/8FVM3tQ824oSvzDkVVNJRxnk88UKlmOAecmlb63Klxm3heWIdgvXzVUc41GERyNjbzuz0qy4QwKPSUufLE0mFfdrU1q5kUi6tpAvYhB8PjoKd6NNDcOHJyo65pPYukiFbmIIT3yRXkd5FaeqkUuVU565NK23LS61fpMjRQtg5UYHcDJ\/kilSM471TbF2QPL8zc49qJCjtTcmFDp1u1kIxmpXSJuIzUpsl2zrEDvXIV5CQi5wCT7AVqV0q1jI2Qqd3dvi\/mihBGIPS2ARsCjLjHFPlrCz6VJKheN\/TkPUZ4P6UIH1G2O30nbyBmtNd2kljJsflD8je4\/7Q+4Gp6\/axwJpIyNSvODE\/1GK0Gi6AsavNckPLt+Feyn381yr4PFHR3fpRgCh0vyP4vFBBwwIPmiIxzROjr61vK0yBxvO0sM46ZxRf2eE5PpLx2GRTlFMYNE54qUctvEGBGcHzUo5DL3A2gV2cFRUqVS1VJClxGY5Fyp\/Y+9KbnR3TJjHqL46j6VKlDrkZueklzW7KxGMY7GjLPTZrphtXah++3T6e9SpUeQWr10htoiiW8Kwx9FGK5iGWOe4qVKrQptKtipUqVrX\/2Q=="
+        },
+        "updatedAt": 1798146608595,
+        "location": {
+            "permissionGranted": true,
+            "status": "available",
+            "latitude": 32.017136,
+            "longitude": 34.7555683,
+            "accuracyMeters": 100,
+            "provider": "network",
+            "measuredAt": 1798146496069
+        },
+        "screenTime": {
+            "periodStart": 1798063200000,
+            "periodEnd": 1798146608598,
+            "weekPeriodStart": 1797717600000,
+            "weekPeriodEnd": 1798146608598,
+            "usageAccessGranted": true,
+            "status": "available",
+            "totalForegroundMillis": 12217493,
+            "totalMinutes": 203,
+            "byApp": {
+                "com.sec.android.app.myfiles": {
+                    "name": "הקבצים שלי",
+                    "foregroundMillis": 32370,
+                    "minutes": 0
+                },
+                "com.android.settings.intelligence": {
+                    "name": "הצעות של הגדרות",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.samsungpass": {
+                    "name": "Samsung Pass",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.ons": {
+                    "name": "com.android.ons",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.stk2": {
+                    "name": "ערכת SIM",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.mcfserver": {
+                    "name": "Samsung Multi Connectivity",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.aodservice": {
+                    "name": "Always On Display",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.scloud": {
+                    "name": "Samsung Cloud",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.sm.policy": {
+                    "name": "SCPM Client",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.mobileservice": {
+                    "name": "שיתוף קבוצתי",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.phone": {
+                    "name": "טלפון",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.beaconmanager": {
+                    "name": "SmartThings",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.packageinstaller": {
+                    "name": "מתקין החבילה",
+                    "foregroundMillis": 68118,
+                    "minutes": 1
+                },
+                "com.samsung.android.hmt.vrsvc": {
+                    "name": "Gear VR Service",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.sec.android.application.csc": {
+                    "name": "CSC",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.app.camera": {
+                    "name": "מצלמה",
+                    "foregroundMillis": 35139,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.appsedge": {
+                    "name": "יישומים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.bixby.agent": {
+                    "name": "Bixby Voice",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.provider.badge": {
+                    "name": "BadgeProvider",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.authfw": {
+                    "name": "Authentication Framework",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.apps.restore": {
+                    "name": "Android Switch",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.cmh": {
+                    "name": "CMHProvider",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.lool": {
+                    "name": "תחזוקת המכשיר",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.app.launcher": {
+                    "name": "דף הבית של One UI",
+                    "foregroundMillis": 933692,
+                    "minutes": 15
+                },
+                "com.android.providers.telephony": {
+                    "name": "Dialer Storage",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.as": {
+                    "name": "שירותי התאמה אישית של מכשירים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.providers.contacts": {
+                    "name": "אחסון אנשי קשר",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.epdg": {
+                    "name": "com.sec.epdg",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.server.telecom": {
+                    "name": "טלפון",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.mdecservice": {
+                    "name": "שיחות והודעות במכשירים אחרים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.dynamiclock": {
+                    "name": "שירותי טפט",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.mdx.kit": {
+                    "name": "MDE Service Framework",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.bixby.wakeup": {
+                    "name": "השכמה קולית",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.enterprise.mdm.services.simpin": {
+                    "name": "Enterprise Sim Pin Service",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.samsungpassautofill": {
+                    "name": "מילוי אוטו' עם Samsung Pass",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.stk": {
+                    "name": "ערכת SIM",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.providers.media": {
+                    "name": "אחסון מדיה",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.app.clockpackage": {
+                    "name": "שעון",
+                    "foregroundMillis": 626776,
+                    "minutes": 10
+                },
+                "com.sec.imsservice": {
+                    "name": "IMS Service",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.nfc": {
+                    "name": "NFC",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.fmm": {
+                    "name": "אתר את הנייד שלי",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.knox.containercore": {
+                    "name": "מסך בית אישי",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.notes": {
+                    "name": "Samsung Notes",
+                    "foregroundMillis": 3595680,
+                    "minutes": 59
+                },
+                "com.samsung.android.app.telephonyui": {
+                    "name": "הגדרות שיחה",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.sharelive": {
+                    "name": "שיתוף מהיר",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.gsf": {
+                    "name": "Google Services Framework",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "kcm.fm.volume": {
+                    "name": "kcm.fm.volume",
+                    "foregroundMillis": 9849,
+                    "minutes": 0
+                },
+                "com.sec.android.daemonapp": {
+                    "name": "מזג אוויר",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.apps.tachyon": {
+                    "name": "‏Meet",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.location.nsflp2": {
+                    "name": "Samsung Location SDK",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "android": {
+                    "name": "מערכת Android",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.networkstack.inprocess": {
+                    "name": "NetworkStack",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.gms": {
+                    "name": "Google Play Services",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.koshermobile.filteredstore": {
+                    "name": "היישומים המאושרים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.location.fused": {
+                    "name": "Fused Location",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.server.wifi.mobilewips.client": {
+                    "name": "MobileWips",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.dsms": {
+                    "name": "Dsms",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.allshare.service.mediashare": {
+                    "name": "Nearby Service",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.providers.settings": {
+                    "name": "אחסון הגדרות",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.systemui": {
+                    "name": "ממשק המערכת",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.projection.gearhead": {
+                    "name": "Android Auto",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.dsi.ant.server": {
+                    "name": "שירות ANT+ HAL",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.se": {
+                    "name": "SecureElementApplication",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.permissioncontroller": {
+                    "name": "בקר הרשאות",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.providers.media": {
+                    "name": "מדיית אחסון שניה",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.providers.downloads": {
+                    "name": "מנהל ההורדות",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.bixby.service": {
+                    "name": "שירות Bixby",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.easysetup": {
+                    "name": "סריקה לאיתור מכשירים סמוכים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.koshermobile.agent": {
+                    "name": "Kosher Mobile Agent",
+                    "foregroundMillis": 3044976,
+                    "minutes": 50
+                },
+                "com.samsung.android.smartmirroring": {
+                    "name": "Smart View",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.ext.services": {
+                    "name": "Android Services Library",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.routines": {
+                    "name": "Bixby Routines",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.kidsinstaller": {
+                    "name": "מתקין Samsung Kids",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.waze": {
+                    "name": "Waze",
+                    "foregroundMillis": 5015,
+                    "minutes": 0
+                },
+                "com.android.bluetooth": {
+                    "name": "Bluetooth",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.sve": {
+                    "name": "SecVideoEngineService",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.rubin.app": {
+                    "name": "שירות התאמה",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.tranzmate": {
+                    "name": "Moovit",
+                    "foregroundMillis": 12127,
+                    "minutes": 0
+                },
+                "com.sec.android.app.soundalive": {
+                    "name": "SoundAlive",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.mdx": {
+                    "name": "קשר לשירות של Windows",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.diagmonagent": {
+                    "name": "DiagMonAgent",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.cidmanager": {
+                    "name": "CIDManager",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.providers.blockednumber": {
+                    "name": "שמירת מספרים חסומים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.desktopmode.uiservice": {
+                    "name": "Samsung DeX",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.smartcapture": {
+                    "name": "צילום Samsung",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.osp.app.signin": {
+                    "name": "Samsung Account",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.gallery3d": {
+                    "name": "גלריה",
+                    "foregroundMillis": 62175,
+                    "minutes": 1
+                },
+                "com.samsung.android.net.wifi.wifiguider": {
+                    "name": "עצות לשימוש ב-Wi-Fi",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.sdhms": {
+                    "name": "Samsung Device Health Manager Service",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.sec.android.teegris.tui_service": {
+                    "name": "TEEgrisTuiService",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.ims": {
+                    "name": "com.sec.ims",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.provider.filterprovider": {
+                    "name": "Filter Provider",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "fm.jewishmusic.application": {
+                    "name": "Zing Music",
+                    "foregroundMillis": 3763831,
+                    "minutes": 62
+                },
+                "com.samsung.android.app.cocktailbarservice": {
+                    "name": "מסך Edge",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.settings": {
+                    "name": "הגדרות",
+                    "foregroundMillis": 27745,
+                    "minutes": 0
+                }
+            },
+            "weekTotalForegroundMillis": 27239744,
+            "weekTotalMinutes": 453,
+            "weekByApp": {
+                "com.sec.android.app.myfiles": {
+                    "name": "הקבצים שלי",
+                    "foregroundMillis": 269525,
+                    "minutes": 4
+                },
+                "com.android.ons": {
+                    "name": "com.android.ons",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.stk2": {
+                    "name": "ערכת SIM",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.aodservice": {
+                    "name": "Always On Display",
+                    "foregroundMillis": 37,
+                    "minutes": 0
+                },
+                "com.samsung.android.scloud": {
+                    "name": "Samsung Cloud",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.mobileservice": {
+                    "name": "שיתוף קבוצתי",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.beaconmanager": {
+                    "name": "SmartThings",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.hmt.vrsvc": {
+                    "name": "Gear VR Service",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.packageinstaller": {
+                    "name": "מתקין החבילה",
+                    "foregroundMillis": 126259,
+                    "minutes": 2
+                },
+                "com.samsung.sec.android.application.csc": {
+                    "name": "CSC",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.bixby.agent": {
+                    "name": "Bixby Voice",
+                    "foregroundMillis": 1509,
+                    "minutes": 0
+                },
+                "com.google.android.apps.restore": {
+                    "name": "Android Switch",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.cmh": {
+                    "name": "CMHProvider",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.app.launcher": {
+                    "name": "דף הבית של One UI",
+                    "foregroundMillis": 4019878,
+                    "minutes": 66
+                },
+                "com.android.providers.telephony": {
+                    "name": "Dialer Storage",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.as": {
+                    "name": "שירותי התאמה אישית של מכשירים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.enterprise.mdm.services.simpin": {
+                    "name": "Enterprise Sim Pin Service",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.samsungpassautofill": {
+                    "name": "מילוי אוטו' עם Samsung Pass",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.mtp": {
+                    "name": "‏מארח פרוטוקול העברת מדיה (MTP)",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.app.clockpackage": {
+                    "name": "שעון",
+                    "foregroundMillis": 626776,
+                    "minutes": 10
+                },
+                "com.android.documentsui": {
+                    "name": "קבצים",
+                    "foregroundMillis": 2752,
+                    "minutes": 0
+                },
+                "com.android.nfc": {
+                    "name": "NFC",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.sharelive": {
+                    "name": "שיתוף מהיר",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.gsf": {
+                    "name": "Google Services Framework",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.daemonapp": {
+                    "name": "מזג אוויר",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.apps.tachyon": {
+                    "name": "‏Meet",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.networkstack.inprocess": {
+                    "name": "NetworkStack",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.autodoodle.service": {
+                    "name": "AutoDoodle",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.koshermobile.filteredstore": {
+                    "name": "היישומים המאושרים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.location.fused": {
+                    "name": "Fused Location",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.server.wifi.mobilewips.client": {
+                    "name": "MobileWips",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.dsms": {
+                    "name": "Dsms",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.providers.settings": {
+                    "name": "אחסון הגדרות",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.systemui": {
+                    "name": "ממשק המערכת",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.dsi.ant.server": {
+                    "name": "שירות ANT+ HAL",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.permissioncontroller": {
+                    "name": "בקר הרשאות",
+                    "foregroundMillis": 3392,
+                    "minutes": 0
+                },
+                "com.samsung.android.providers.media": {
+                    "name": "מדיית אחסון שניה",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.smartmirroring": {
+                    "name": "Smart View",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.routines": {
+                    "name": "Bixby Routines",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.waze": {
+                    "name": "Waze",
+                    "foregroundMillis": 131449,
+                    "minutes": 2
+                },
+                "com.samsung.android.rubin.app": {
+                    "name": "שירות התאמה",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.tranzmate": {
+                    "name": "Moovit",
+                    "foregroundMillis": 12127,
+                    "minutes": 0
+                },
+                "com.sec.android.mimage.photoretouching": {
+                    "name": "עורך תמונות",
+                    "foregroundMillis": 207352,
+                    "minutes": 3
+                },
+                "com.android.shell": {
+                    "name": "מעטפת",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.smartcapture": {
+                    "name": "צילום Samsung",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.osp.app.signin": {
+                    "name": "Samsung Account",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.gallery3d": {
+                    "name": "גלריה",
+                    "foregroundMillis": 587377,
+                    "minutes": 9
+                },
+                "com.samsung.android.net.wifi.wifiguider": {
+                    "name": "עצות לשימוש ב-Wi-Fi",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.sdhms": {
+                    "name": "Samsung Device Health Manager Service",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.sec.android.teegris.tui_service": {
+                    "name": "TEEgrisTuiService",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.ims": {
+                    "name": "com.sec.ims",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "fm.jewishmusic.application": {
+                    "name": "Zing Music",
+                    "foregroundMillis": 9335095,
+                    "minutes": 155
+                },
+                "com.samsung.android.provider.filterprovider": {
+                    "name": "Filter Provider",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.cocktailbarservice": {
+                    "name": "מסך Edge",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.settings": {
+                    "name": "הגדרות",
+                    "foregroundMillis": 129946,
+                    "minutes": 2
+                },
+                "com.samsung.android.singletake.service": {
+                    "name": "טייק בודד",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.samsungpass": {
+                    "name": "Samsung Pass",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.settings.intelligence": {
+                    "name": "הצעות של הגדרות",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.mcfserver": {
+                    "name": "Samsung Multi Connectivity",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.sm.policy": {
+                    "name": "SCPM Client",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.phone": {
+                    "name": "טלפון",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.appsedge": {
+                    "name": "יישומים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.app.camera": {
+                    "name": "מצלמה",
+                    "foregroundMillis": 1267539,
+                    "minutes": 21
+                },
+                "com.sec.android.provider.badge": {
+                    "name": "BadgeProvider",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.authfw": {
+                    "name": "Authentication Framework",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.honeyboard": {
+                    "name": "מקלדת Samsung",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.lool": {
+                    "name": "תחזוקת המכשיר",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.providers.contacts": {
+                    "name": "אחסון אנשי קשר",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.externalstorage": {
+                    "name": "אחסון חיצוני",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.epdg": {
+                    "name": "com.sec.epdg",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.server.telecom": {
+                    "name": "טלפון",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.mdecservice": {
+                    "name": "שיחות והודעות במכשירים אחרים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.dynamiclock": {
+                    "name": "שירותי טפט",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.mdx.kit": {
+                    "name": "MDE Service Framework",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.bixby.wakeup": {
+                    "name": "השכמה קולית",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.stk": {
+                    "name": "ערכת SIM",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.providers.media": {
+                    "name": "אחסון מדיה",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.imsservice": {
+                    "name": "IMS Service",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.fmm": {
+                    "name": "אתר את הנייד שלי",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.knox.containercore": {
+                    "name": "מסך בית אישי",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.notes": {
+                    "name": "Samsung Notes",
+                    "foregroundMillis": 6139959,
+                    "minutes": 102
+                },
+                "com.samsung.android.app.telephonyui": {
+                    "name": "הגדרות שיחה",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "kcm.fm.volume": {
+                    "name": "kcm.fm.volume",
+                    "foregroundMillis": 9849,
+                    "minutes": 0
+                },
+                "com.sec.location.nsflp2": {
+                    "name": "Samsung Location SDK",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "android": {
+                    "name": "מערכת Android",
+                    "foregroundMillis": 24845,
+                    "minutes": 0
+                },
+                "com.google.android.gms": {
+                    "name": "Google Play Services",
+                    "foregroundMillis": 1828,
+                    "minutes": 0
+                },
+                "com.samsung.android.app.omcagent": {
+                    "name": "עדכון תצורה",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.allshare.service.mediashare": {
+                    "name": "Nearby Service",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.google.android.projection.gearhead": {
+                    "name": "Android Auto",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.se": {
+                    "name": "SecureElementApplication",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.providers.downloads": {
+                    "name": "מנהל ההורדות",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.bixby.service": {
+                    "name": "שירות Bixby",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.easysetup": {
+                    "name": "סריקה לאיתור מכשירים סמוכים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.koshermobile.agent": {
+                    "name": "Kosher Mobile Agent",
+                    "foregroundMillis": 4341148,
+                    "minutes": 72
+                },
+                "com.google.android.ext.services": {
+                    "name": "Android Services Library",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.kidsinstaller": {
+                    "name": "מתקין Samsung Kids",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.bluetooth": {
+                    "name": "Bluetooth",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.sve": {
+                    "name": "SecVideoEngineService",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.app.soundalive": {
+                    "name": "SoundAlive",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.mdx": {
+                    "name": "קשר לשירות של Windows",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.diagmonagent": {
+                    "name": "DiagMonAgent",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.cidmanager": {
+                    "name": "CIDManager",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.providers.blockednumber": {
+                    "name": "שמירת מספרים חסומים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.sec.android.desktopmode.uiservice": {
+                    "name": "Samsung DeX",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.traceur": {
+                    "name": "עקבות מערכת",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.samsung.android.forest": {
+                    "name": "'שימוש חכם בדיגיטל' ובקרת הורים",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
+                "com.android.htmlviewer": {
+                    "name": "מציג HTML",
+                    "foregroundMillis": 1102,
+                    "minutes": 0
+                }
+            }
+        }
+    },
     "managementRequests": [],
     "managerGrants": [],
     "allowedApps": [
@@ -42,13 +1093,18 @@
         "com.tranzmate",
         "com.waze",
         "fm.jewishmusic.application",
-        "com.koshermobile.filteredstore",
-        "com.samsung.android.video"
-    ],
-    "blockedApps": [
         "kcm.fm.volume",
         "com.microsoft.appmanager",
-        "com.ideomobile.hapoalim"
+        "com.koshermobile.filteredstore",
+        "com.microsoft",
+        "com.egged.egg",
+        "com.google.android.apps.docs",
+        "com.chrome.beta",
+        "com.chrome.dev",
+        "com.google.android.webview.canary"
+    ],
+    "blockedApps": [
+        "com.samsung.android.video"
     ],
     "restrictions": {
         "BlockUnknownSources": false,
@@ -60,9 +1116,7 @@
     },
     "active": true,
     "affectedPackages": [
-        "kcm.fm.volume",
-        "com.microsoft.appmanager",
-        "com.ideomobile.hapoalim"
+        "com.samsung.android.video"
     ],
     "blockedSystemApps": [],
     "screenTime": {
@@ -76,7 +1130,87 @@
             "com.tranzmate"
         ]
     },
-    "locationZones": [],
+    "locationZones": [
+        {
+            "id": "8193c133-cec4-4899-9e13-d3115b594dd5",
+            "name": "בית",
+            "latitude": 32.0156785,
+            "longitude": 34.7545706,
+            "radiusMeters": 100,
+            "enabled": true,
+            "beforeAllowed": {
+                "com.sec.android.app.myfiles": true,
+                "com.microsoft.appmanager": true,
+                "com.samsung.android.samsungpass": true,
+                "com.diotek.sec.lookup.dictionary": true,
+                "com.sec.android.daemonapp": true,
+                "com.google.android.apps.tachyon": true,
+                "com.android.stk2": true,
+                "com.chrome.beta": true,
+                "com.samsung.android.scloud": true,
+                "com.samsung.android.dialer": true,
+                "com.samsung.android.messaging": true,
+                "com.google.android.gms": true,
+                "com.koshermobile.filteredstore": true,
+                "com.samsung.android.app.simplesharing": true,
+                "com.samsung.android.app.contacts": true,
+                "com.samsung.android.ardrawing": true,
+                "com.sec.android.app.camera": true,
+                "com.samsung.android.bixby.agent": true,
+                "com.sec.android.app.voicenote": true,
+                "com.google.android.projection.gearhead": true,
+                "com.google.android.webview.canary": true,
+                "com.samsung.android.app.galaxyfinder": true,
+                "com.ideomobile.discount": true,
+                "com.samsung.android.lool": true,
+                "com.samsung.android.app.ledbackcover": true,
+                "com.samsung.android.video": true,
+                "com.samsung.android.knox.containeragent": true,
+                "com.microsoft": true,
+                "com.samsung.android.visionintelligence": true,
+                "com.android.vending": true,
+                "com.samsung.android.app.routines": true,
+                "com.waze": true,
+                "com.samsung.android.calendar": true,
+                "com.chrome.dev": true,
+                "com.tranzmate": true,
+                "com.android.stk": true,
+                "com.sec.android.app.clockpackage": true,
+                "com.sec.android.gallery3d": true,
+                "fm.jewishmusic.application": true,
+                "com.google.android.apps.docs": true,
+                "com.samsung.android.app.notes": true,
+                "com.sec.android.app.popupcalculator": true,
+                "com.ideomobile.hapoalim": true,
+                "com.samsung.android.forest": true,
+                "kcm.fm.volume": true,
+                "com.egged.egg": true,
+                "com.csdroid.pkg": true
+            },
+            "insideAllowed": {
+                "com.sec.android.app.myfiles": true,
+                "com.google.android.apps.tachyon": true,
+                "com.samsung.android.dialer": true,
+                "com.samsung.android.messaging": true,
+                "com.waze": true,
+                "com.samsung.android.calendar": true,
+                "com.koshermobile.filteredstore": true,
+                "com.samsung.android.app.contacts": true,
+                "com.tranzmate": true,
+                "com.sec.android.app.camera": true,
+                "com.sec.android.app.voicenote": true,
+                "com.sec.android.gallery3d": true,
+                "com.sec.android.app.clockpackage": true,
+                "fm.jewishmusic.application": true,
+                "com.samsung.android.app.notes": true,
+                "com.ideomobile.hapoalim": true,
+                "com.sec.android.app.popupcalculator": true,
+                "com.ideomobile.discount": true,
+                "kcm.fm.volume": true,
+                "com.csdroid.pkg": true
+            }
+        }
+    ],
     "childFloor": {
         "allowedApps": false,
         "screenTime": false
