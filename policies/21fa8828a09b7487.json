@@ -16,29 +16,29 @@
             "color": -1734094,
             "jpegBase64": "\/9j\/4AAQSkZJRgABAQAAAQABAAD\/2wBDAAsICAoIBwsKCQoNDAsNERwSEQ8PESIZGhQcKSQrKigkJyctMkA3LTA9MCcnOEw5PUNFSElIKzZPVU5GVEBHSEX\/2wBDAQwNDREPESESEiFFLicuRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUX\/wAARCABIAEgDASIAAhEBAxEB\/8QAGgAAAgMBAQAAAAAAAAAAAAAABAUAAwYCAf\/EADEQAAIBAwMDAgMHBQEAAAAAAAECAwAEEQUSITFBYRNRIjKBFEJScZGhsSMkksHR8f\/EABgBAAMBAQAAAAAAAAAAAAAAAAECAwAE\/8QAGxEBAQEBAAMBAAAAAAAAAAAAAQARAiExQRL\/2gAMAwEAAhEDEQA\/ADjJzXgbNc4qq7uPstrJLuXKjgN3NcV1VzyrGN0jhV92OKBl160icqCz47qOKRJYX+pSNKVOGOd7nA+nirJNBmjX+pLz46U+H1h5fRO49dspCFMhQn8QxTAHIBByD0IrFJYXHrBVUYHPNO4XutLTfLmS1yAT12eR4oIHqwv2fBjirUwwoaKRJo1eNgytyCO9ERkKRS7GsC4PIzUq4LxUo2kwIPeld3\/darDbsAY0+NvNMRt7ySH8yP8AlCtbJLqBIbO6Eqf1o5kB1yJfVLGBtklwgPsO1WxXVrdAmGRXx12nNJLqznHwRwRBc\/hJNH6NZyQs7SKBke1bAKpu3j6taxSbEjkkbP3ENNrHZfxPb3NvNEsy7VMkZAP1pLqWm3D3Rkjk2q3TAHFN9Kvr+ziWKOTKd1dQQaVDNh5lWlxy6fe3OnTjmPn9\/wDYxThTiiNWst12198jNAm5QvzEk\/6FARs2flb\/ABNb35k9Te1cOuO4qUFbXccUwDMPIqUSGyNmNe20oF1GWx3Gfz\/8FVM3tQ824oSvzDkVVNJRxnk88UKlmOAecmlb63Klxm3heWIdgvXzVUc41GERyNjbzuz0qy4QwKPSUufLE0mFfdrU1q5kUi6tpAvYhB8PjoKd6NNDcOHJyo65pPYukiFbmIIT3yRXkd5FaeqkUuVU565NK23LS61fpMjRQtg5UYHcDJ\/kilSM471TbF2QPL8zc49qJCjtTcmFDp1u1kIxmpXSJuIzUpsl2zrEDvXIV5CQi5wCT7AVqV0q1jI2Qqd3dvi\/mihBGIPS2ARsCjLjHFPlrCz6VJKheN\/TkPUZ4P6UIH1G2O30nbyBmtNd2kljJsflD8je4\/7Q+4Gp6\/axwJpIyNSvODE\/1GK0Gi6AsavNckPLt+Feyn381yr4PFHR3fpRgCh0vyP4vFBBwwIPmiIxzROjr61vK0yBxvO0sM46ZxRf2eE5PpLx2GRTlFMYNE54qUctvEGBGcHzUo5DL3A2gV2cFRUqVS1VJClxGY5Fyp\/Y+9KbnR3TJjHqL46j6VKlDrkZueklzW7KxGMY7GjLPTZrphtXah++3T6e9SpUeQWr10htoiiW8Kwx9FGK5iGWOe4qVKrQptKtipUqVrX\/2Q=="
         },
-        "updatedAt": 1798147198071,
+        "updatedAt": 1798149424465,
         "location": {
             "permissionGranted": true,
             "status": "available",
-            "latitude": 32.0171092,
-            "longitude": 34.7555265,
-            "accuracyMeters": 48,
-            "provider": "fused",
-            "measuredAt": 1798147198054
+            "latitude": 32.017129,
+            "longitude": 34.7555647,
+            "accuracyMeters": 100,
+            "provider": "network",
+            "measuredAt": 1798149380287
         },
         "screenTime": {
             "periodStart": 1798063200000,
-            "periodEnd": 1798147198073,
+            "periodEnd": 1798149424469,
             "weekPeriodStart": 1797717600000,
-            "weekPeriodEnd": 1798147198073,
+            "weekPeriodEnd": 1798149424469,
             "usageAccessGranted": true,
             "status": "available",
-            "totalForegroundMillis": 12806825,
-            "totalMinutes": 213,
+            "totalForegroundMillis": 13474144,
+            "totalMinutes": 224,
             "byApp": {
                 "com.sec.android.app.myfiles": {
                     "name": "הקבצים שלי",
-                    "foregroundMillis": 32370,
+                    "foregroundMillis": 37062,
                     "minutes": 0
                 },
                 "com.android.settings.intelligence": {
@@ -98,7 +98,7 @@
                 },
                 "com.google.android.packageinstaller": {
                     "name": "מתקין החבילה",
-                    "foregroundMillis": 68118,
+                    "foregroundMillis": 118333,
                     "minutes": 1
                 },
                 "com.samsung.android.hmt.vrsvc": {
@@ -153,7 +153,7 @@
                 },
                 "com.sec.android.app.launcher": {
                     "name": "דף הבית של One UI",
-                    "foregroundMillis": 977414,
+                    "foregroundMillis": 981166,
                     "minutes": 16
                 },
                 "com.android.providers.telephony": {
@@ -378,8 +378,8 @@
                 },
                 "com.koshermobile.agent": {
                     "name": "Kosher Mobile Agent",
-                    "foregroundMillis": 3589969,
-                    "minutes": 59
+                    "foregroundMillis": 4198629,
+                    "minutes": 69
                 },
                 "com.samsung.android.smartmirroring": {
                     "name": "Smart View",
@@ -512,12 +512,12 @@
                     "minutes": 0
                 }
             },
-            "weekTotalForegroundMillis": 27829076,
-            "weekTotalMinutes": 463,
+            "weekTotalForegroundMillis": 28496395,
+            "weekTotalMinutes": 474,
             "weekByApp": {
                 "com.sec.android.app.myfiles": {
                     "name": "הקבצים שלי",
-                    "foregroundMillis": 269525,
+                    "foregroundMillis": 274217,
                     "minutes": 4
                 },
                 "com.android.ons": {
@@ -557,7 +557,7 @@
                 },
                 "com.google.android.packageinstaller": {
                     "name": "מתקין החבילה",
-                    "foregroundMillis": 126259,
+                    "foregroundMillis": 176474,
                     "minutes": 2
                 },
                 "com.samsung.sec.android.application.csc": {
@@ -582,7 +582,7 @@
                 },
                 "com.sec.android.app.launcher": {
                     "name": "דף הבית של One UI",
-                    "foregroundMillis": 4063600,
+                    "foregroundMillis": 4067352,
                     "minutes": 67
                 },
                 "com.android.providers.telephony": {
@@ -982,8 +982,8 @@
                 },
                 "com.koshermobile.agent": {
                     "name": "Kosher Mobile Agent",
-                    "foregroundMillis": 4886141,
-                    "minutes": 81
+                    "foregroundMillis": 5494801,
+                    "minutes": 91
                 },
                 "com.google.android.ext.services": {
                     "name": "Android Services Library",
