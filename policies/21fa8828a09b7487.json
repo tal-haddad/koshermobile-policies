@@ -1,5 +1,5 @@
 {
-    "version": 31,
+    "version": 32,
     "profileName": "testFromAndroid",
     "deviceSnapshot": {},
     "managementRequests": [],
@@ -53,7 +53,6 @@
         "com.google.android.webview.canary"
     ],
     "blockedApps": [
-        "com.samsung.android.video"
     ],
     "restrictions": {
         "BlockUnknownSources": false,
