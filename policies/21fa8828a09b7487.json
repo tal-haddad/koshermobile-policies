@@ -16,25 +16,25 @@
             "color": -1734094,
             "jpegBase64": "\/9j\/4AAQSkZJRgABAQAAAQABAAD\/2wBDAAsICAoIBwsKCQoNDAsNERwSEQ8PESIZGhQcKSQrKigkJyctMkA3LTA9MCcnOEw5PUNFSElIKzZPVU5GVEBHSEX\/2wBDAQwNDREPESESEiFFLicuRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUX\/wAARCABIAEgDASIAAhEBAxEB\/8QAGgAAAgMBAQAAAAAAAAAAAAAABAUAAwYCAf\/EADEQAAIBAwMDAgMHBQEAAAAAAAECAwAEEQUSITFBYRNRIjKBFEJScZGhsSMkksHR8f\/EABgBAAMBAQAAAAAAAAAAAAAAAAECAwAE\/8QAGxEBAQEBAAMBAAAAAAAAAAAAAQARAiExQRL\/2gAMAwEAAhEDEQA\/ADjJzXgbNc4qq7uPstrJLuXKjgN3NcV1VzyrGN0jhV92OKBl160icqCz47qOKRJYX+pSNKVOGOd7nA+nirJNBmjX+pLz46U+H1h5fRO49dspCFMhQn8QxTAHIBByD0IrFJYXHrBVUYHPNO4XutLTfLmS1yAT12eR4oIHqwv2fBjirUwwoaKRJo1eNgytyCO9ERkKRS7GsC4PIzUq4LxUo2kwIPeld3\/darDbsAY0+NvNMRt7ySH8yP8AlCtbJLqBIbO6Eqf1o5kB1yJfVLGBtklwgPsO1WxXVrdAmGRXx12nNJLqznHwRwRBc\/hJNH6NZyQs7SKBke1bAKpu3j6taxSbEjkkbP3ENNrHZfxPb3NvNEsy7VMkZAP1pLqWm3D3Rkjk2q3TAHFN9Kvr+ziWKOTKd1dQQaVDNh5lWlxy6fe3OnTjmPn9\/wDYxThTiiNWst12198jNAm5QvzEk\/6FARs2flb\/ABNb35k9Te1cOuO4qUFbXccUwDMPIqUSGyNmNe20oF1GWx3Gfz\/8FVM3tQ824oSvzDkVVNJRxnk88UKlmOAecmlb63Klxm3heWIdgvXzVUc41GERyNjbzuz0qy4QwKPSUufLE0mFfdrU1q5kUi6tpAvYhB8PjoKd6NNDcOHJyo65pPYukiFbmIIT3yRXkd5FaeqkUuVU565NK23LS61fpMjRQtg5UYHcDJ\/kilSM471TbF2QPL8zc49qJCjtTcmFDp1u1kIxmpXSJuIzUpsl2zrEDvXIV5CQi5wCT7AVqV0q1jI2Qqd3dvi\/mihBGIPS2ARsCjLjHFPlrCz6VJKheN\/TkPUZ4P6UIH1G2O30nbyBmtNd2kljJsflD8je4\/7Q+4Gp6\/axwJpIyNSvODE\/1GK0Gi6AsavNckPLt+Feyn381yr4PFHR3fpRgCh0vyP4vFBBwwIPmiIxzROjr61vK0yBxvO0sM46ZxRf2eE5PpLx2GRTlFMYNE54qUctvEGBGcHzUo5DL3A2gV2cFRUqVS1VJClxGY5Fyp\/Y+9KbnR3TJjHqL46j6VKlDrkZueklzW7KxGMY7GjLPTZrphtXah++3T6e9SpUeQWr10htoiiW8Kwx9FGK5iGWOe4qVKrQptKtipUqVrX\/2Q=="
         },
-        "updatedAt": 1798152469543,
+        "updatedAt": 1798195187943,
         "location": {
             "permissionGranted": true,
             "status": "available",
-            "latitude": 32.0171921,
-            "longitude": 34.7555293,
-            "accuracyMeters": 8,
-            "provider": "fused",
-            "measuredAt": 1798152469344
+            "latitude": 32.0171072,
+            "longitude": 34.7555635,
+            "accuracyMeters": 47.359,
+            "provider": "network",
+            "measuredAt": 1798195176386
         },
         "screenTime": {
             "periodStart": 1798149600000,
-            "periodEnd": 1798152469545,
+            "periodEnd": 1798195187945,
             "weekPeriodStart": 1797717600000,
-            "weekPeriodEnd": 1798152469545,
+            "weekPeriodEnd": 1798195187945,
             "usageAccessGranted": true,
             "status": "available",
-            "totalForegroundMillis": 9605473,
-            "totalMinutes": 160,
+            "totalForegroundMillis": 9805529,
+            "totalMinutes": 163,
             "byApp": {
                 "com.sec.android.app.myfiles": {
                     "name": "הקבצים שלי",
@@ -108,8 +108,8 @@
                 },
                 "com.sec.android.app.camera": {
                     "name": "מצלמה",
-                    "foregroundMillis": 35139,
-                    "minutes": 0
+                    "foregroundMillis": 77440,
+                    "minutes": 1
                 },
                 "com.samsung.android.app.appsedge": {
                     "name": "יישומים",
@@ -148,8 +148,8 @@
                 },
                 "com.sec.android.app.launcher": {
                     "name": "דף הבית של One UI",
-                    "foregroundMillis": 1623834,
-                    "minutes": 27
+                    "foregroundMillis": 1715514,
+                    "minutes": 28
                 },
                 "com.android.providers.telephony": {
                     "name": "Dialer Storage",
@@ -226,6 +226,11 @@
                     "foregroundMillis": 0,
                     "minutes": 0
                 },
+                "com.samsung.clipboardsaveservice": {
+                    "name": "ClipboardSaveService",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
                 "com.samsung.android.fmm": {
                     "name": "אתר את הנייד שלי",
                     "foregroundMillis": 0,
@@ -257,8 +262,13 @@
                     "minutes": 0
                 },
                 "kcm.fm.volume": {
-                    "name": "kcm.fm.volume",
+                    "name": "מיוזיק ווליום",
                     "foregroundMillis": 3989,
+                    "minutes": 0
+                },
+                "com.sec.android.daemonapp": {
+                    "name": "מזג אוויר",
+                    "foregroundMillis": 0,
                     "minutes": 0
                 },
                 "com.google.android.apps.tachyon": {
@@ -363,8 +373,8 @@
                 },
                 "com.koshermobile.agent": {
                     "name": "Kosher Mobile Agent",
-                    "foregroundMillis": 4639646,
-                    "minutes": 77
+                    "foregroundMillis": 4705721,
+                    "minutes": 78
                 },
                 "com.samsung.android.smartmirroring": {
                     "name": "Smart View",
@@ -401,8 +411,13 @@
                     "foregroundMillis": 0,
                     "minutes": 0
                 },
+                "com.samsung.android.rubin.app": {
+                    "name": "שירות התאמה",
+                    "foregroundMillis": 0,
+                    "minutes": 0
+                },
                 "com.tranzmate": {
-                    "name": "com.tranzmate",
+                    "name": "Moovit",
                     "foregroundMillis": 12127,
                     "minutes": 0
                 },
@@ -492,8 +507,8 @@
                     "minutes": 0
                 }
             },
-            "weekTotalForegroundMillis": 30528889,
-            "weekTotalMinutes": 508,
+            "weekTotalForegroundMillis": 30728945,
+            "weekTotalMinutes": 512,
             "weekByApp": {
                 "com.sec.android.app.myfiles": {
                     "name": "הקבצים שלי",
@@ -562,8 +577,8 @@
                 },
                 "com.sec.android.app.launcher": {
                     "name": "דף הבית של One UI",
-                    "foregroundMillis": 4807997,
-                    "minutes": 80
+                    "foregroundMillis": 4899677,
+                    "minutes": 81
                 },
                 "com.android.providers.telephony": {
                     "name": "Dialer Storage",
@@ -598,6 +613,11 @@
                 "com.android.documentsui": {
                     "name": "קבצים",
                     "foregroundMillis": 2752,
+                    "minutes": 0
+                },
+                "com.samsung.clipboardsaveservice": {
+                    "name": "ClipboardSaveService",
+                    "foregroundMillis": 0,
                     "minutes": 0
                 },
                 "com.android.nfc": {
@@ -701,7 +721,7 @@
                     "minutes": 0
                 },
                 "com.tranzmate": {
-                    "name": "com.tranzmate",
+                    "name": "Moovit",
                     "foregroundMillis": 12127,
                     "minutes": 0
                 },
@@ -807,7 +827,7 @@
                 },
                 "com.sec.android.app.camera": {
                     "name": "מצלמה",
-                    "foregroundMillis": 1267539,
+                    "foregroundMillis": 1309840,
                     "minutes": 21
                 },
                 "com.sec.android.provider.badge": {
@@ -906,7 +926,7 @@
                     "minutes": 0
                 },
                 "kcm.fm.volume": {
-                    "name": "kcm.fm.volume",
+                    "name": "מיוזיק ווליום",
                     "foregroundMillis": 9849,
                     "minutes": 0
                 },
@@ -962,8 +982,8 @@
                 },
                 "com.koshermobile.agent": {
                     "name": "Kosher Mobile Agent",
-                    "foregroundMillis": 6090920,
-                    "minutes": 101
+                    "foregroundMillis": 6156995,
+                    "minutes": 102
                 },
                 "com.google.android.ext.services": {
                     "name": "Android Services Library",
