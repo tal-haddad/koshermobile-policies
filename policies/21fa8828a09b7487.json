@@ -1,5 +1,5 @@
 {
-    "version": 47,
+    "version": 48,
     "profileName": "testFromAndroid",
     "deviceSnapshot": {
         "device": {
@@ -1126,7 +1126,9 @@
     "blockedSystemApps": [],
     "screenTime": {
         "overallLimitMinutes": 0,
-        "appLimitsMinutes": {},
+        "appLimitsMinutes": {
+            "com.csdroid.pkg": 60
+        },
         "overallExemptions": [
             "fm.jewishmusic.application",
             "com.samsung.android.app.notes",
