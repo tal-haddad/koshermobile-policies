@@ -1,5 +1,5 @@
 {
-    "version": 45,
+    "version": 46,
     "profileName": "testFromAndroid",
     "deviceSnapshot": {
         "device": {
@@ -1114,13 +1114,17 @@
         "com.samsung.android.calendar": "לוח שנה",
         "com.koshermobile.filteredstore": "היישומים המאושרים",
         "com.samsung.android.app.contacts": "אנשי קשר",
+        "com.tranzmate": "Moovit",
         "com.sec.android.app.camera": "מצלמה",
+        "com.sec.android.app.voicenote": "רשמקול",
         "com.sec.android.gallery3d": "גלריה",
         "com.sec.android.app.clockpackage": "שעון",
         "fm.jewishmusic.application": "Zing Music",
         "com.samsung.android.app.notes": "Samsung Notes",
+        "com.ideomobile.hapoalim": "בנק הפועלים",
         "com.sec.android.app.popupcalculator": "מחשבון",
         "com.ideomobile.discount": "בנק דיסקונט",
+        "kcm.fm.volume": "מיוזיק ווליום",
         "com.csdroid.pkg": "Package Names"
     }
 }
