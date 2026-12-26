@@ -16,7 +16,7 @@
             "color": -1734094,
             "jpegBase64": "\/9j\/4AAQSkZJRgABAQAAAQABAAD\/2wBDAAsICAoIBwsKCQoNDAsNERwSEQ8PESIZGhQcKSQrKigkJyctMkA3LTA9MCcnOEw5PUNFSElIKzZPVU5GVEBHSEX\/2wBDAQwNDREPESESEiFFLicuRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUX\/wAARCABIAEgDASIAAhEBAxEB\/8QAGgAAAgMBAQAAAAAAAAAAAAAABAUAAwYCAf\/EADEQAAIBAwMDAgMHBQEAAAAAAAECAwAEEQUSITFBYRNRIjKBFEJScZGhsSMkksHR8f\/EABgBAAMBAQAAAAAAAAAAAAAAAAECAwAE\/8QAGxEBAQEBAAMBAAAAAAAAAAAAAQARAiExQRL\/2gAMAwEAAhEDEQA\/ADjJzXgbNc4qq7uPstrJLuXKjgN3NcV1VzyrGN0jhV92OKBl160icqCz47qOKRJYX+pSNKVOGOd7nA+nirJNBmjX+pLz46U+H1h5fRO49dspCFMhQn8QxTAHIBByD0IrFJYXHrBVUYHPNO4XutLTfLmS1yAT12eR4oIHqwv2fBjirUwwoaKRJo1eNgytyCO9ERkKRS7GsC4PIzUq4LxUo2kwIPeld3\/darDbsAY0+NvNMRt7ySH8yP8AlCtbJLqBIbO6Eqf1o5kB1yJfVLGBtklwgPsO1WxXVrdAmGRXx12nNJLqznHwRwRBc\/hJNH6NZyQs7SKBke1bAKpu3j6taxSbEjkkbP3ENNrHZfxPb3NvNEsy7VMkZAP1pLqWm3D3Rkjk2q3TAHFN9Kvr+ziWKOTKd1dQQaVDNh5lWlxy6fe3OnTjmPn9\/wDYxThTiiNWst12198jNAm5QvzEk\/6FARs2flb\/ABNb35k9Te1cOuO4qUFbXccUwDMPIqUSGyNmNe20oF1GWx3Gfz\/8FVM3tQ824oSvzDkVVNJRxnk88UKlmOAecmlb63Klxm3heWIdgvXzVUc41GERyNjbzuz0qy4QwKPSUufLE0mFfdrU1q5kUi6tpAvYhB8PjoKd6NNDcOHJyo65pPYukiFbmIIT3yRXkd5FaeqkUuVU565NK23LS61fpMjRQtg5UYHcDJ\/kilSM471TbF2QPL8zc49qJCjtTcmFDp1u1kIxmpXSJuIzUpsl2zrEDvXIV5CQi5wCT7AVqV0q1jI2Qqd3dvi\/mihBGIPS2ARsCjLjHFPlrCz6VJKheN\/TkPUZ4P6UIH1G2O30nbyBmtNd2kljJsflD8je4\/7Q+4Gp6\/axwJpIyNSvODE\/1GK0Gi6AsavNckPLt+Feyn381yr4PFHR3fpRgCh0vyP4vFBBwwIPmiIxzROjr61vK0yBxvO0sM46ZxRf2eE5PpLx2GRTlFMYNE54qUctvEGBGcHzUo5DL3A2gV2cFRUqVS1VJClxGY5Fyp\/Y+9KbnR3TJjHqL46j6VKlDrkZueklzW7KxGMY7GjLPTZrphtXah++3T6e9SpUeQWr10htoiiW8Kwx9FGK5iGWOe4qVKrQptKtipUqVrX\/2Q=="
         },
-        "updatedAt": 1798310342695,
+        "updatedAt": 1798310355259,
         "location": {
             "permissionGranted": true,
             "status": "available",
@@ -28,12 +28,12 @@
         },
         "screenTime": {
             "periodStart": 1798236000000,
-            "periodEnd": 1798310342696,
+            "periodEnd": 1798310355260,
             "weekPeriodStart": 1797717600000,
-            "weekPeriodEnd": 1798310342696,
+            "weekPeriodEnd": 1798310355260,
             "usageAccessGranted": true,
             "status": "available",
-            "totalForegroundMillis": 3902992,
+            "totalForegroundMillis": 3915537,
             "totalMinutes": 65,
             "byApp": {
                 "com.sec.android.app.myfiles": {
@@ -1128,7 +1128,7 @@
                 },
                 "com.koshermobile.agent": {
                     "name": "Kosher Mobile Agent",
-                    "foregroundMillis": 28076,
+                    "foregroundMillis": 40621,
                     "minutes": 0
                 },
                 "com.samsung.android.sdm.config": {
@@ -1197,7 +1197,7 @@
                     "minutes": 0
                 }
             },
-            "weekTotalForegroundMillis": 36938490,
+            "weekTotalForegroundMillis": 36951035,
             "weekTotalMinutes": 615,
             "weekByApp": {
                 "com.sec.android.app.myfiles": {
@@ -2362,7 +2362,7 @@
                 },
                 "com.koshermobile.agent": {
                     "name": "Kosher Mobile Agent",
-                    "foregroundMillis": 6432704,
+                    "foregroundMillis": 6445249,
                     "minutes": 107
                 },
                 "com.samsung.android.sdm.config": {
